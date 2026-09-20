@@ -1,11 +1,7 @@
 <h1 align="center">Teresa Domínguez Otero</h1>
 
 <p align="center">
-  <b>Software Engineer · Big Data Master's Student</b>
-</p>
-
-<p align="center">
-  <i>"Girls who code write the future."</i>
+  <b>Software Engineer · Big Data Master's Student · Data & AI</b>
 </p>
 
 ---
@@ -14,7 +10,7 @@
 
 I'm a **Software Engineer** graduated from the **University of Oviedo**, currently pursuing a **Master's Degree in Big Data** at **Universidad Pontificia Comillas – ICAI**.
 
-I'm interested in **software development, data, artificial intelligence, and distributed systems**, and I enjoy building projects that combine different areas of technology.
+I'm interested in **data, artificial intelligence and software engineering**, and I enjoy building projects that combine different areas of technology.
 
 * 🎓 B.Sc. in **Software Engineering — University of Oviedo**
 * 🎓 M.Sc. in **Big Data — Universidad Pontificia Comillas (ICAI)**
@@ -28,7 +24,6 @@ I'm interested in **software development, data, artificial intelligence, and dis
 ### 📊 Data & Analysis
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white">
@@ -39,7 +34,7 @@ I'm interested in **software development, data, artificial intelligence, and dis
 ### 💾 Databases
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
 </p>
@@ -50,7 +45,6 @@ I'm interested in **software development, data, artificial intelligence, and dis
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
 </p>
 
 ### 🌐 Web Development
@@ -69,8 +63,9 @@ I'm interested in **software development, data, artificial intelligence, and dis
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
 </p>
+
 
 ---
 
@@ -94,25 +89,25 @@ A complete **compiler developed in Java** for a custom procedural language, impl
   <img src="https://gh-card.dev/repos/teredguez/Evaluacion-Preoperatoria.svg" width="400">
 </a>
 
-My **Bachelor's Thesis project**, a client-server system developed to support preoperative evaluation and cardiovascular risk prediction at the **Anesthesiology Service of Hospital Álvaro Cunqueiro**.
+A **full-stack clinical decision-support system** developed as my Bachelor's Thesis to support preoperative evaluation and cardiovascular risk prediction at the **Anesthesiology Service of Hospital Álvaro Cunqueiro (Vigo)**.
 
 **Tech:** Angular · TypeScript · Node.js · Express · PostgreSQL · Python · scikit-learn · Docker
 
 ---
 
-## 📌 More Projects Coming Soon
+## 📚 Currently Learning
 
-More projects focused on **software engineering, Big Data, data analysis, and artificial intelligence** will be added soon. 🚀
+I'm currently deepening my knowledge in:
 
+* **Machine Learning**
+* **Data Engineering & Big Data**
+* **Data Architectures**
+* **Functional & Concurrent Programming**
+* **Cloud Computing & AWS**
+* **Spark**
+  
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=teredguez&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
----
 
 ## 🔗 Connect with Me
 
