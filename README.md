@@ -17,14 +17,11 @@ I'm interested in **Data Science, Artificial Intelligence and Software Engineeri
 * 💻 Interested in **Data Science, Machine Learning & Software Engineering**
 * 🚀 Always learning and building new projects
 
----
-
 ## 🚀 Featured Projects
 
-### 📈 Spain Unemployment Forecasting | Machine Learning & Time Series
+### 📈 [Spain Unemployment Forecasting | Machine Learning & Time Series](https://github.com/teredguez/Unemployment-Forecasting)
 
-<a href="https://github.com/teredguez/Unemployment-Forecasting">
-</a>
+[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/teredguez/Unemployment-Forecasting)
 
 An **end-to-end time series forecasting project** combining statistical modelling and machine learning to predict monthly unemployment in Spain using over 25 years of historical data.
 
@@ -34,10 +31,9 @@ Implemented and benchmarked **SARIMA, SARIMAX, NARX neural networks, ETS and lin
 
 ---
 
-### 🏥 Preoperative Evaluation & Predictive Decision Support System
+### 🏥 [Preoperative Evaluation & Predictive Decision Support System](https://github.com/teredguez/Evaluacion-Preoperatoria)
 
-<a href="https://github.com/teredguez/Evaluacion-Preoperatoria">
-</a>
+[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/teredguez/Evaluacion-Preoperatoria)
 
 A **full-stack clinical decision-support system** developed as my Bachelor's Thesis to support preoperative evaluation and cardiovascular risk prediction at the **Anesthesiology Service of Hospital Álvaro Cunqueiro (Vigo)**.
 
@@ -45,10 +41,9 @@ A **full-stack clinical decision-support system** developed as my Bachelor's The
 
 ---
 
-### ⚙️ End-to-End Compiler
+### ⚙️ [End-to-End Compiler](https://github.com/teredguez/Compiler)
 
-<a href="https://github.com/teredguez/Compiler">
-</a>
+[![View Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/teredguez/Compiler)
 
 A complete **compiler developed in Java** for a custom procedural language, implementing the full compilation pipeline from **lexical and syntax analysis to semantic analysis and P-code generation**.
 
