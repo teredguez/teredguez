@@ -23,8 +23,7 @@ I'm interested in **Data Science, Artificial Intelligence and Software Engineeri
 
 ### 📈 Spain Unemployment Forecasting | Machine Learning & Time Series
 
-<a href="https://github.com/teredguez/spain-unemployment-forecasting">
-  <img src="https://gh-card.dev/repos/teredguez/spain-unemployment-forecasting.svg" width="400">
+<a href="https://github.com/teredguez/Unemployment-Forecasting">
 </a>
 
 An **end-to-end time series forecasting project** combining statistical modelling and machine learning to predict monthly unemployment in Spain using over 25 years of historical data.
@@ -38,7 +37,6 @@ Implemented and benchmarked **SARIMA, SARIMAX, NARX neural networks, ETS and lin
 ### 🏥 Preoperative Evaluation & Predictive Decision Support System
 
 <a href="https://github.com/teredguez/Evaluacion-Preoperatoria">
-  <img src="https://gh-card.dev/repos/teredguez/Evaluacion-Preoperatoria.svg" width="400">
 </a>
 
 A **full-stack clinical decision-support system** developed as my Bachelor's Thesis to support preoperative evaluation and cardiovascular risk prediction at the **Anesthesiology Service of Hospital Álvaro Cunqueiro (Vigo)**.
@@ -50,7 +48,6 @@ A **full-stack clinical decision-support system** developed as my Bachelor's The
 ### ⚙️ End-to-End Compiler
 
 <a href="https://github.com/teredguez/Compiler">
-  <img src="https://gh-card.dev/repos/teredguez/Compiler.svg" width="400">
 </a>
 
 A complete **compiler developed in Java** for a custom procedural language, implementing the full compilation pipeline from **lexical and syntax analysis to semantic analysis and P-code generation**.
